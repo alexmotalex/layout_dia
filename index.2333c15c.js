@@ -1,0 +1,2 @@
+var e=document.querySelector(".carousel__button--prev"),n=document.querySelector(".carousel__button--next"),t=1;function l(e){var n=document.getElementsByClassName("js-slide");e>n.length&&(t=1),e<1&&(t=n.length);for(var l=0;l<n.length;l++)n[l].style.display="none";n[t-1].style.display="block"}null==e||e.addEventListener("click",function(){l(t+=-1)}),null==n||n.addEventListener("click",function(){l(t+=1)}),l(t),l(t+=1);
+//# sourceMappingURL=index.2333c15c.js.map
